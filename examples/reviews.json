@@ -1,0 +1,9 @@
+{"feedbacks": [
+  {"id": "ex1", "productValuation": 5, "text": "Держит тепло весь рабочий день, в машине в подстаканник встала", "pros": "", "cons": "", "matchingSize": "", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex2", "productValuation": 1, "text": "Через неделю начала подтекать крышка, в сумке всё мокрое", "pros": "", "cons": "Протекает", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex3", "productValuation": 2, "text": "Пришла в мятой коробке, на корпусе вмятина", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex4", "productValuation": 3, "text": "Цвет не как на фото, темнее", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex5", "productValuation": 1, "text": "Не хватает силиконового кольца в крышке, в комплекте нет", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex6", "productValuation": 2, "text": "Пахнет пластиком, неделю выветривала", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}},
+  {"id": "ex7", "productValuation": 4, "text": "Хорошая, но тяжеловата", "productDetails": {"nmId": 100001, "productName": "Термокружка 500 мл"}}
+]}

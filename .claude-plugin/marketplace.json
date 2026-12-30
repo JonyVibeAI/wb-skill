@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wb-skill",
+  "description": "Скиллы для Wildberries: 8 бесплатных скиллов Claude для продавца на WB",
+  "owner": { "name": "JonyVibeAI" },
+  "plugins": [
+    {
+      "name": "wb-seller",
+      "description": "8 скиллов Claude для продавца Wildberries: ответы на отзывы и вопросы через API продавца, утренняя сводка, разбор конкурента, карточка по топ-10, цены конкурентов, возвраты и частые вопросы.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/JonyVibeAI/wb-skill"
+    }
+  ]
+}
